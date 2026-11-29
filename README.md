@@ -1,6 +1,7 @@
 ## Project Structure
 
-```
+---
+
 atm-banking-service/
 ├── index.html   # User interface and multi-view ATM screens
 ├── style.css    # Layout, responsive styling, and named CSS colors
