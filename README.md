@@ -18,24 +18,17 @@ A responsive web application for a **24/7 Self-Service ATM Terminal** built with
 
 ## Project Structure
 
+```text
 atm-banking-service/
 ├── index.html   # User interface and ATM action screens
 ├── style.css    # Layout, responsive styling, and color-coded controls
 ├── script.js    # Account state, validation, transactions, and reset logic
 └── README.md    # Project documentation
 
-## How to Run Locally
-
+How to Run Locally
 1. Clone the repository:
-
-git clone [https://github.com/misganew-dot/atm-banking-service.git](https://misganew-dot.github.io/atm-banking-service/)
-
+git clone [https://github.com/misganew-dot/atm-banking-service.git](https://github.com/misganew-dot/atm-banking-service.git)
 2. Navigate into the project directory:
-
 cd atm-banking-service
-
-3. Open `index.html` in any modern web browser.
-
-## Author
-
-**Misganew Fentahun** — [@misganew-dot](https://github.com/misganew-dot)
+Author
+Misganew Fentahun — @misganew-dot
