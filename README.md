@@ -28,7 +28,7 @@ atm-banking-service/
 
 1. Clone the repository:
 
-git clone https://github.com/misganew-dot/atm-banking-service.git
+git clone [https://github.com/misganew-dot/atm-banking-service.git](https://github.com/misganew-dot/atm-banking-service.git)
 
 2. Navigate into the project directory:
 
