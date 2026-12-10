@@ -18,6 +18,7 @@ A responsive web application for a **24/7 Self-Service ATM Terminal** built with
 
 ## Project Structure
 
+```text
 atm-banking-service/
 ├── index.html   # User interface and ATM action screens
 ├── style.css    # Layout, responsive styling, and color-coded controls
