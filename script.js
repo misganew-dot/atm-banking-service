@@ -14,7 +14,6 @@ function getAccounts() {
         return {};
     }
 }
-
 function saveAccounts(accounts) {
     localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts));
 }
@@ -155,7 +154,6 @@ function renderHistory() {
         `;
     }).join('');
 }
-
 function resetBankData() {
     if (confirm("Are you sure you want to reset all accounts and transaction history?")) {
         localStorage.removeItem(ACCOUNTS_KEY);
@@ -190,7 +188,6 @@ function isValidName(name) {
     if (/^(.)\1+$/.test(lettersOnly) || /(.)\1{2,}/.test(lettersOnly)) {
         return false;
     }
-
     return true;
 }
 
@@ -245,7 +242,6 @@ function validateForm(type) {
         alert("Signature must be at least 3 characters!");
         return;
     }
-
     const fullName = normalizeName(fname, lname);
     const accounts = getAccounts();
 
@@ -261,7 +257,6 @@ function validateForm(type) {
             }
             if (!verifyAccountPin(accounts, acc, pin, pinEl)) return;
         }
-
         accounts[acc].balance = Number((accounts[acc].balance + amt).toFixed(2));
         saveAccounts(accounts);
         renderAccounts();
@@ -277,7 +272,6 @@ function validateForm(type) {
             amount: amt,
             date: now
         });
-
         let receiptHTML = `
             <b>ATM Deposit Successful! ✅</b><br><br>
             <strong>Reference:</strong> ${ref}<br>
@@ -343,7 +337,6 @@ function validateForm(type) {
         document.getElementById('receipt').innerHTML = receiptHTML;
         document.getElementById('receipt').style.display = 'block';
     }
-
     fnameEl.value = '';
     lnameEl.value = '';
     accEl.value = '';
@@ -410,7 +403,6 @@ function validateTransfer() {
         alert("Amount must be between 1 and 5,000,000 ETB!");
         return;
     }
-
     const senderName = normalizeName(fname, lname);
     const receiverName = normalizeName(rfname, rlname);
     const accounts = getAccounts();
@@ -433,7 +425,6 @@ function validateTransfer() {
         alert(`Insufficient balance for transfer! Available balance for ${accounts[acc].name}: ${formatAmount(accounts[acc].balance)} ETB`);
         return;
     }
-
     if (!accounts[racc]) {
         accounts[racc] = { name: receiverName, pin: "0000", balance: 0, failedAttempts: 0, locked: false };
     } else if (accounts[racc].name.toLowerCase() !== receiverName.toLowerCase()) {
@@ -442,7 +433,6 @@ function validateTransfer() {
         alert(`Receiver account ${racc} belongs to "${accounts[racc].name}". Please check receiver name!`);
         return;
     }
-
     accounts[acc].balance = Number((accounts[acc].balance - amt).toFixed(2));
     accounts[racc].balance = Number((accounts[racc].balance + amt).toFixed(2));
     saveAccounts(accounts);
@@ -461,7 +451,6 @@ function validateTransfer() {
         amount: amt,
         date: now
     });
-
     let receiptHTML = `
         <b>ATM Transfer Successful! ✅</b><br><br>
         <strong>Reference:</strong> ${ref}<br>
@@ -475,7 +464,7 @@ function validateTransfer() {
     `;
     document.getElementById('receipt').innerHTML = receiptHTML;
     document.getElementById('receipt').style.display = 'block';
-
+    
     fnameEl.value = '';
     lnameEl.value = '';
     accEl.value = '';
@@ -485,6 +474,5 @@ function validateTransfer() {
     raccEl.value = '';
     amtEl.value = '';
 }
-
 renderAccounts();
 renderHistory();
