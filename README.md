@@ -7,7 +7,6 @@ A responsive web application for a **24/7 Self-Service ATM Terminal** built with
 🔗 **[Click Me](https://misganew-dot.github.io/atm-banking-service/)**
 
 ## Features
-
 - **Deposit Money:** Add funds to an account with input validation and immediate balance updates.
 - **Withdraw Money:** Withdraw available funds with balance and amount checks.
 - **Transfer Money:** Transfer funds between accounts cleanly and reliably.
@@ -17,6 +16,7 @@ A responsive web application for a **24/7 Self-Service ATM Terminal** built with
 - **Responsive Interface:** Designed with clear color-coded action buttons and adaptable layout for different screen sizes.
 
 ## Project Structure
+
 
 ```text
 atm-banking-service/
